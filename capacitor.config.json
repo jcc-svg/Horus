@@ -1,0 +1,11 @@
+{
+  "appId": "io.horus.intel",
+  "appName": "Horus",
+  "webDir": "dist",
+  "backgroundColor": "#070b10",
+  "android": { "allowMixedContent": false },
+  "plugins": {
+    "CapacitorHttp": { "enabled": true },
+    "StatusBar": { "style": "DARK", "backgroundColor": "#070b10", "overlaysWebView": false }
+  }
+}
